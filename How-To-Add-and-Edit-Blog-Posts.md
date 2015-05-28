@@ -7,8 +7,13 @@ You can use HTML or [Markdown](http://daringfireball.net/projects/markdown/synta
 ### Click the "+" icon:
 ![](http://s1.postimg.org/dg29yr0hr/cssconf_create_new_file_on_github.png)
 
+### Name the file:
+The name of the file controls when it is published and what the URL will look like. Just follow the naming conventions described in the [README](https://github.com/cssconf/blog-content).
+
+![](http://s7.postimg.org/a97zny6or/name.png)
+
 ### Edit the file:
-![](http://s1.postimg.org/b051yn7sv/cssconf_edit_file_on_github.png)
+![](http://s7.postimg.org/s1y59kdaz/write.png)
 
 ### When done, commit it:
-![](http://s22.postimg.org/uoaw67pfl/cssconf_commit.png)
+![](http://s7.postimg.org/q8v8l8s4b/commit.png)
